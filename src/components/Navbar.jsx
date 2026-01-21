@@ -24,12 +24,20 @@ const Navbar = () => {
       position: 'sticky',
       top: 0,
       zIndex: 1000,
-      padding: '1rem 0'
+      padding: '0.5rem 0'
     }}>
       <div className="container flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2" style={{ textDecoration: 'none', color: 'var(--color-primary)' }}>
-          <Compass size={32} />
-          <span style={{ fontSize: '1.5rem', fontWeight: 'bold', letterSpacing: '-0.5px' }}>TravelGuide</span>
+        <Link to="/" className="flex items-center gap-2" style={{ textDecoration: 'none' }}>
+          <img
+            src="/travelo-logo-wide.png"
+            alt="Travelo"
+            style={{
+              height: '90px',
+              width: 'auto',
+              maxWidth: '100%',
+              objectFit: 'contain'
+            }}
+          />
         </Link>
 
         {/* Desktop Nav */}
@@ -55,8 +63,8 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Menu Button */}
-        <button 
-          className="mobile-menu-btn" 
+        <button
+          className="mobile-menu-btn"
           onClick={() => setIsOpen(!isOpen)}
           style={{ display: 'block', background: 'none', border: 'none', color: 'var(--color-text-main)' }}
         >
@@ -98,7 +106,7 @@ const Navbar = () => {
           ))}
         </div>
       )}
-      
+
       <style>{`
         @media (min-width: 768px) {
           .desktop-nav { display: flex !important; }
